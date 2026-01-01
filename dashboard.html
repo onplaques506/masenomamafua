@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Maseno Mama Fua</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="padding-top: 80px;">
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">✨ Maseno Mama Fua</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <span class="navbar-text ms-auto me-3 fw-bold text-dark">Hi, Mello</span>
+                <a href="book.html" class="btn btn-primary rounded-pill px-4 me-2">Book New Cleaner</a>
+                <a href="index.html" class="btn btn-outline-danger rounded-pill px-4">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="alert alert-warning rounded-pill px-4 text-center mb-4">
+            ⚠️ Simulation Mode: No active database or payments.
+        </div>
+
+        <h2 class="fw-bold mb-4">My Bookings history</h2>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="glass-card p-4">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h5 class="fw-bold">Jane Doe (Cleaner)</h5>
+                            <p class="text-muted small mb-2">0712 345 678</p>
+                        </div>
+                        <span class="badge rounded-pill bg-success">
+                            Paid
+                        </span>
+                    </div>
+                    <hr style="opacity:0.1">
+                    <div class="row">
+                        <div class="col-6">
+                            <small class="text-muted d-block">Service Date</small>
+                            <strong>Dec 15, 2025, 10:00 AM</strong>
+                        </div>
+                        <div class="col-6 text-end">
+                            <small class="text-muted d-block">Amount</small>
+                            <strong class="text-primary">KES 500.00</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty State Example -->
+            <!-- 
+            <div class="text-center py-5 glass-card">
+                <h3>No bookings yet 🧹</h3>
+                <p class="text-muted">Ready to get your room cleaned?</p>
+                <a href="book.html" class="btn btn-primary rounded-pill mt-3">Book Your First Cleaner</a>
+            </div> 
+            -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

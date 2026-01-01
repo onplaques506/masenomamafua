@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Cleaner - Maseno Mama Fua</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="padding-top: 80px;">
+    <nav class="navbar navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Maseno Mama Fua</a>
+            <div class="d-flex">
+                <a href="dashboard.html" class="btn btn-outline-light me-2">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h2>Book a Cleaning Service</h2>
+        <div class="row mt-4">
+            <div class="col-md-8 mx-auto">
+                <div class="glass-card p-4">
+                    <h4 class="mb-3">Booking Details</h4>
+
+                    <form
+                        onsubmit="event.preventDefault(); alert('In simulation mode, this would trigger an M-Pesa STK Push to your phone!'); window.location.href='dashboard.html';">
+                        <div class="mb-3">
+                            <label>Select Cleaner</label>
+                            <select class="form-select" required>
+                                <option value="">-- Choose a Cleaner --</option>
+                                <option value="1">Jane Doe (Available)</option>
+                                <option value="2">John Smith (Available)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Service Type</label>
+                            <select id="service_type" class="form-select" required onchange="updateAmount()">
+                                <option value="house_cleaning">House Cleaning (KES 500)</option>
+                                <option value="laundry">Laundry Services (KES 800)</option>
+                                <option value="deep_cleaning">Deep Cleaning (KES 1,500)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Amount to Pay (KES)</label>
+                            <input type="text" id="amount" class="form-control" value="500" readonly>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Date & Time</label>
+                            <input type="datetime-local" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Location Details (Hostel/Apartment & Room No)</label>
+                            <textarea class="form-control" rows="3" required
+                                placeholder="e.g. Tsunami Hostel, Room 12"></textarea>
+                        </div>
+
+                        <div class="alert alert-info">
+                            <strong>Note:</strong> This is a simulation. No real money will be deducted.
+                        </div>
+
+                        <button type="submit" class="btn btn-success btn-lg w-100">Simulate Payment & Book</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function updateAmount() {
+            const service = document.getElementById('service_type').value;
+            let amount = 0;
+            if (service === 'house_cleaning') amount = 500;
+            else if (service === 'laundry') amount = 800;
+            else if (service === 'deep_cleaning') amount = 1500;
+            document.getElementById('amount').value = amount;
+        }
+    </script>
+</body>
+
+</html>
